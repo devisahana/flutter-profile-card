@@ -24,3 +24,8 @@ A simple and elegant Profile Card application built using Flutter.
 Devi Sahana
 
 © 2026 Devi Sahana | All Rights Reserved
+
+## App Screeshot
+
+![Flutter Profile Card]
+(profile-card-screenshot.png)
