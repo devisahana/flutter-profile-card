@@ -25,7 +25,7 @@ Devi Sahana
 
 © 2026 Devi Sahana | All Rights Reserved
 
-## App Screeshot
+## App Screenshot
 
 ![Flutter Profile Card]
 (profile-card-screenshot.png)
