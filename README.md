@@ -21,6 +21,6 @@ A simple and elegant Profile Card application built using Flutter.
 - pubspec.yaml
 
 ## Developed By
-Sahana
+Devi Sahana
 
-© 2026 Sahana | All Rights Reserved
+© 2026 Devi Sahana | All Rights Reserved
